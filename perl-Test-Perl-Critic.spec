@@ -7,12 +7,12 @@
 Summary:	Test::Perl::Critic - Use Perl::Critic in test programs
 Summary(pl.UTF-8):	Test::Perl::Critic - użycie Perl::Critic w programach testowych
 Name:		perl-Test-Perl-Critic
-Version:	1.03
-Release:	2
+Version:	1.04
+Release:	1
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/Test/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	b10da607ed6c6c07eba99e48ce77d88a
+# Source0-md5:	f313542fbbeff041dd1b8ebe96b95e8f
 URL:		http://search.cpan.org/dist/Test-Perl-Critic/
 BuildRequires:	perl-Module-Build >= 0.40
 BuildRequires:	perl-devel >= 1:5.8.0
